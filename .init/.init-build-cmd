@@ -1,0 +1,4 @@
+{
+    "command": "./gradlew build",
+    "working_directory": "/home/kavia/workspace/code-generation/personal-notes-organizer-27027-27036/notes_manager_backend"
+}
